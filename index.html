@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="DevFlow is a developer productivity platform concept designed to help developers organize projects, manage tasks and track development progress.">
+
+    <meta name="author" content="Barshan Roy">
+
+    <title>DevFlow | Developer Productivity Platform</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER / NAVIGATION
+    ====================================================== -->
+
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo" aria-label="DevFlow Home">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-code"></i>
+                </span>
+
+                <span class="logo-text">
+                    Dev<span>Flow</span>
+                </span>
+            </a>
+
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#features" class="nav-btn">
+                Get Started
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- =====================================================
+             HERO SECTION
+        ====================================================== -->
+
+        <section class="hero" id="home">
+
+            <div class="container hero-container">
+
+                <!-- Hero Left -->
+                <div class="hero-content">
+
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-bolt"></i>
+                        Built for modern developers
+                    </div>
+
+                    <h1>
+                        Build Better.<br>
+                        Work <span>Smarter.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        DevFlow helps developers organize projects,
+                        manage tasks and keep their development workflow
+                        in one simple and productive workspace.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#features" class="btn btn-primary">
+                            Get Started
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#about" class="btn btn-secondary">
+                            <i class="fa-solid fa-circle-play"></i>
+                            Learn More
+                        </a>
+
+                    </div>
+
+
+                    <!-- Product Highlights -->
+                    <div class="hero-stats">
+
+                        <div class="stat">
+                            <h3>Simple</h3>
+                            <p>Task Management</p>
+                        </div>
+
+                        <div class="stat">
+                            <h3>Clear</h3>
+                            <p>Progress Tracking</p>
+                        </div>
+
+                        <div class="stat">
+                            <h3>Focused</h3>
+                            <p>Developer Workflow</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Hero Right -->
+                <div class="hero-visual">
+
+                    <div class="dashboard-card">
+
+                        <!-- Dashboard Header -->
+                        <div class="dashboard-header">
+
+                            <div>
+                                <span class="dashboard-label">
+                                    Workspace
+                                </span>
+
+                                <h2>
+                                    Project Dashboard
+                                </h2>
+                            </div>
+
+                            <div class="profile-circle">
+                                BR
+                            </div>
+
+                        </div>
+
+
+                        <!-- Project Progress -->
+                        <div class="project-progress">
+
+                            <div class="progress-info">
+                                <span>Portfolio Website Project</span>
+                                <strong>75%</strong>
+                            </div>
+
+                            <div class="progress-bar">
+                                <div class="progress-fill"></div>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Task List -->
+                        <div class="task-list">
+
+                            <div class="task-item">
+
+                                <div class="task-icon completed">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+
+                                <div class="task-content">
+                                    <h4>Design Homepage</h4>
+                                    <p>Completed</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="task-item">
+
+                                <div class="task-icon completed">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+
+                                <div class="task-content">
+                                    <h4>Create Responsive Layout</h4>
+                                    <p>Completed</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="task-item">
+
+                                <div class="task-icon active">
+                                    <i class="fa-solid fa-code"></i>
+                                </div>
+
+                                <div class="task-content">
+                                    <h4>Build Features Section</h4>
+                                    <p>In Progress</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="task-item">
+
+                                <div class="task-icon pending">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+
+                                <div class="task-content">
+                                    <h4>Final Testing</h4>
+                                    <p>Pending</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Dashboard Footer -->
+                        <div class="dashboard-footer">
+
+                            <div class="team-members">
+                                <span>BR</span>
+                                <span>JS</span>
+                                <span>UI</span>
+                            </div>
+
+                            <div class="workflow-status">
+                                <i class="fa-solid fa-circle-check"></i>
+                                Workflow Active
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Floating Card 1 -->
+                    <div class="floating-card commits-card">
+
+                        <div class="floating-icon">
+                            <i class="fa-solid fa-code-branch"></i>
+                        </div>
+
+                        <div>
+                            <strong>24</strong>
+                            <span>Commits Today</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Floating Card 2 -->
+                    <div class="floating-card tasks-card">
+
+                        <div class="floating-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+
+                        <div>
+                            <strong>8 Tasks</strong>
+                            <span>Completed</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             FEATURES SECTION
+        ====================================================== -->
+
+        <section class="features" id="features">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        FEATURES
+                    </span>
+
+                    <h2>
+                        Everything you need to
+                        <span>stay productive</span>
+                    </h2>
+
+                    <p>
+                        Simple tools designed to help developers
+                        manage their work and focus on building
+                        great software.
+                    </p>
+
+                </div>
+
+
+                <div class="features-grid">
+
+                    <!-- Feature 1 -->
+                    <article class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-list-check"></i>
+                        </div>
+
+                        <h3>
+                            Task Management
+                        </h3>
+
+                        <p>
+                            Organize development tasks, track progress
+                            and keep every project moving in the right
+                            direction.
+                        </p>
+
+                        <a href="#about">
+                            Learn more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+
+                    <!-- Feature 2 -->
+                    <article class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+
+                        <h3>
+                            Progress Tracking
+                        </h3>
+
+                        <p>
+                            Monitor project progress with a clear
+                            overview of completed, active and upcoming
+                            development tasks.
+                        </p>
+
+                        <a href="#about">
+                            Learn more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+
+                    <!-- Feature 3 -->
+                    <article class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-code-branch"></i>
+                        </div>
+
+                        <h3>
+                            Developer Workflow
+                        </h3>
+
+                        <p>
+                            Keep your development process organized
+                            with a workspace designed around modern
+                            coding workflows.
+                        </p>
+
+                        <a href="#about">
+                            Learn more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+
+                    <!-- Feature 4 -->
+                    <article class="feature-card">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+
+                        <h3>
+                            Team Collaboration
+                        </h3>
+
+                        <p>
+                            Keep projects and tasks organized so
+                            development teams can collaborate more
+                            effectively.
+                        </p>
+
+                        <a href="#about">
+                            Learn more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             ABOUT SECTION
+        ====================================================== -->
+
+        <section class="about" id="about">
+
+            <div class="container about-container">
+
+                <!-- About Left -->
+                <div class="about-content">
+
+                    <span class="section-label">
+                        WHY DEVFLOW?
+                    </span>
+
+                    <h2>
+                        Your development<br>
+                        workflow,
+                        <span>simplified.</span>
+                    </h2>
+
+                    <p class="about-description">
+                        Developers often use multiple tools to manage
+                        tasks, projects and progress. DevFlow brings
+                        the essential parts of the workflow together
+                        into one clean workspace.
+                    </p>
+
+
+                    <div class="benefits">
+
+                        <div class="benefit-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <div>
+                                <h4>Simple to use</h4>
+
+                                <p>
+                                    A clean interface without
+                                    unnecessary complexity.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="benefit-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <div>
+                                <h4>Developer focused</h4>
+
+                                <p>
+                                    Designed around everyday
+                                    development workflows.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="benefit-item">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <div>
+                                <h4>Stay organized</h4>
+
+                                <p>
+                                    Keep tasks and project progress
+                                    in one place.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- About Right CTA -->
+                <div class="about-cta">
+
+                    <div class="cta-icon">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+
+                    <h3>
+                        Ready to improve your workflow?
+                    </h3>
+
+                    <p>
+                        Start organizing your development projects
+                        with DevFlow today.
+                    </p>
+
+                    <a href="#features" class="btn btn-primary">
+                        Start Building
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             CALL TO ACTION
+        ====================================================== -->
+
+        <section class="main-cta">
+
+            <div class="container cta-container">
+
+                <div>
+
+                    <span class="cta-label">
+                        START TODAY
+                    </span>
+
+                    <h2>
+                        Turn your ideas into better projects.
+                    </h2>
+
+                    <p>
+                        Stay focused, organize your work and keep building.
+                    </p>
+
+                </div>
+
+
+                <a href="#features" class="cta-button">
+                    Get Started Free
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <!-- Footer Brand -->
+                <div class="footer-brand">
+
+                    <a href="#home" class="logo footer-logo">
+
+                        <span class="logo-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </span>
+
+                        <span class="logo-text">
+                            Dev<span>Flow</span>
+                        </span>
+
+                    </a>
+
+                    <p>
+                        A simple developer productivity platform
+                        concept designed to help developers build
+                        better and work smarter.
+                    </p>
+
+                </div>
+
+
+                <!-- Product Links -->
+                <div class="footer-links">
+
+                    <h4>Product</h4>
+
+                    <a href="#features">
+                        Features
+                    </a>
+
+                    <a href="#about">
+                        About
+                    </a>
+
+                    <a href="#home">
+                        Get Started
+                    </a>
+
+                </div>
+
+
+                <!-- Contact Links -->
+                <div class="footer-links">
+
+                    <h4>Connect</h4>
+
+                    <a href="https://github.com/BarshanRoy"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/barshan-roy-995b1b258/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                    <a href="mailto:barshanroy2004@gmail.com">
+                        Email
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; 2026 DevFlow. All rights reserved.
+                </p>
+
+                <p>
+                    Designed and developed by Barshan Roy.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
